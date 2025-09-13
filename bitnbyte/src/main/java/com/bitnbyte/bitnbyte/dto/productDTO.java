@@ -1,5 +1,6 @@
 package com.bitnbyte.bitnbyte.dto;
 
+import com.bitnbyte.bitnbyte.entity.Category;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -15,4 +16,5 @@ public class productDTO {
     private String description;
     private Double price;
     private Long CategoryId;
+
 }

@@ -7,11 +7,11 @@ import org.springframework.boot.autoconfigure.domain.EntityScan;
 
 
 @Entity
-@Getter@Setter
+@Getter @Setter
 public class Product {
 
     @Id
-    @GeneratedValue(strategy =GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String name;
     private String description;

@@ -26,7 +26,7 @@ public static Category toCategoryEntity(categoryDTO categorydTO){
         categoryDTO categorydtO = new categoryDTO();
         categorydtO.setName(category.getName());
         categorydtO.setId(category.getId());
-//        categorydtO.setProduct(category.getProducts().stream().map(productMapper::toProductDTO).toList());
+       //categorydtO.setProduct(category.getProducts().stream().map(productMapper::toProductDTO).toList());
         return categorydtO;
     }
 
