@@ -1,0 +1,6 @@
+2025-09-13 20:50:10:168 [HikariPool-1 housekeeper]  WARN com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h46m18s256ms6µs800ns).
+2025-09-13 20:50:28:302 [http-nio-8080-exec-1]  INFO o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 20:50:28:303 [http-nio-8080-exec-1]  INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 20:50:28:305 [http-nio-8080-exec-1]  INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-09-13 20:50:55:363 [http-nio-8080-exec-4]  WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.bitnbyte.bitnbyte.exception.categoryNotFoundException: Category 9 doesn't exist]
+2025-09-13 20:50:58:485 [http-nio-8080-exec-5]  WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.bitnbyte.bitnbyte.exception.categoryNotFoundException: Category 9 doesn't exist]

@@ -1,0 +1,5 @@
+2025-09-13 20:53:58:663 [SpringApplicationShutdownHook]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13 20:53:58:679 [tomcat-shutdown]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-13 20:53:58:687 [SpringApplicationShutdownHook]  INFO o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:53:58:694 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-09-13 20:53:58:714 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

@@ -1,0 +1,141 @@
+2025-09-13 20:55:50:898 [SpringApplicationShutdownHook]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13 20:55:50:912 [tomcat-shutdown]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-13 20:55:50:918 [SpringApplicationShutdownHook]  INFO o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:55:50:924 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-09-13 20:55:50:947 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-09-13 20:55:54:481 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - Starting BitnbyteApplication using Java 21.0.7 with PID 49372 (C:\BitandBytes\bitnbyte\target\classes started by Shreya in C:\BitandBytes\bitnbyte)
+2025-09-13 20:55:54:503 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 20:55:54:685 [restartedMain]  INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 20:55:54:685 [restartedMain]  INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 20:55:56:372 [restartedMain]  INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 20:55:56:508 [restartedMain]  INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 114 ms. Found 2 JPA repository interfaces.
+2025-09-13 20:55:57:684 [restartedMain]  INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 20:55:57:710 [restartedMain]  INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-13 20:55:57:716 [restartedMain]  INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 20:55:57:717 [restartedMain]  INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-09-13 20:55:57:844 [restartedMain]  INFO o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 20:55:57:848 [restartedMain]  INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3158 ms
+2025-09-13 20:55:58:342 [restartedMain]  INFO o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-13 20:55:58:525 [restartedMain]  INFO org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-13 20:55:58:700 [restartedMain]  INFO o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-09-13 20:55:59:605 [restartedMain]  INFO o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 20:55:59:675 [restartedMain]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 20:56:00:327 [restartedMain]  INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50ba686f
+2025-09-13 20:56:00:332 [restartedMain]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 20:56:00:421 [restartedMain]  WARN org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 20:56:00:464 [restartedMain]  INFO o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-13 20:56:01:902 [restartedMain]  INFO o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-13 20:56:02:007 [restartedMain]  INFO o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:56:02:840 [restartedMain]  WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 20:56:02:975 [restartedMain]  INFO o.s.v.b.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-09-13 20:56:04:750 [restartedMain]  INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 20:56:04:784 [restartedMain]  INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-13 20:56:04:828 [restartedMain]  INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-13 20:56:04:850 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - Started BitnbyteApplication in 11.47 seconds (process running for 12.509)
+2025-09-13 20:56:04:859 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - This is just test informations
+2025-09-13 21:07:17:721 [SpringApplicationShutdownHook]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13 21:07:17:738 [tomcat-shutdown]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-13 21:07:17:745 [SpringApplicationShutdownHook]  INFO o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 21:07:17:754 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-09-13 21:07:17:778 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-09-13 21:07:27:982 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - Starting BitnbyteApplication using Java 21.0.7 with PID 43468 (C:\BitandBytes\bitnbyte\target\classes started by Shreya in C:\BitandBytes\bitnbyte)
+2025-09-13 21:07:27:986 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 21:07:28:089 [restartedMain]  INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 21:07:28:089 [restartedMain]  INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 21:07:30:376 [restartedMain]  INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 21:07:30:503 [restartedMain]  INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 105 ms. Found 2 JPA repository interfaces.
+2025-09-13 21:07:31:824 [restartedMain]  INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 21:07:31:863 [restartedMain]  INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-13 21:07:31:870 [restartedMain]  INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 21:07:31:871 [restartedMain]  INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-09-13 21:07:32:024 [restartedMain]  INFO o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 21:07:32:027 [restartedMain]  INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3935 ms
+2025-09-13 21:07:32:886 [restartedMain]  INFO o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-13 21:07:33:105 [restartedMain]  INFO org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-13 21:07:33:195 [restartedMain]  INFO o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-09-13 21:07:33:808 [restartedMain]  INFO o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 21:07:33:861 [restartedMain]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 21:07:34:621 [restartedMain]  INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5e6e4cc7
+2025-09-13 21:07:34:629 [restartedMain]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 21:07:34:846 [restartedMain]  WARN org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 21:07:34:896 [restartedMain]  INFO o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-13 21:07:36:364 [restartedMain]  INFO o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-13 21:07:36:469 [restartedMain]  INFO o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 21:07:37:278 [restartedMain]  WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 21:07:37:387 [restartedMain]  INFO o.s.v.b.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-09-13 21:07:38:989 [restartedMain]  INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 21:07:38:999 [restartedMain]  INFO o.s.b.a.e.web.EndpointLinksResolver - Exposing 14 endpoints beneath base path '/actuator'
+2025-09-13 21:07:39:168 [restartedMain]  INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-13 21:07:39:195 [restartedMain]  INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-13 21:07:39:223 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - Started BitnbyteApplication in 12.236 seconds (process running for 13.264)
+2025-09-13 21:07:39:408 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - This is just test informations
+2025-09-13 21:09:38:088 [http-nio-8080-exec-2]  INFO o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 21:09:38:089 [http-nio-8080-exec-2]  INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 21:09:38:093 [http-nio-8080-exec-2]  INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-09-13 21:10:45:059 [http-nio-8080-exec-4]  WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource actuator/healtth.]
+2025-09-13 21:11:37:333 [http-nio-8080-exec-9]  WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource actuator/caches.]
+2025-09-13 21:24:23:949 [SpringApplicationShutdownHook]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13 21:24:23:965 [tomcat-shutdown]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-13 21:24:23:977 [SpringApplicationShutdownHook]  INFO o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 21:24:23:988 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-09-13 21:24:24:025 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-09-13 21:24:30:298 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - Starting BitnbyteApplication using Java 21.0.7 with PID 48668 (C:\BitandBytes\bitnbyte\target\classes started by Shreya in C:\BitandBytes\bitnbyte)
+2025-09-13 21:24:30:302 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 21:24:30:442 [restartedMain]  INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 21:24:30:442 [restartedMain]  INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 21:24:33:035 [restartedMain]  INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 21:24:33:141 [restartedMain]  INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 88 ms. Found 2 JPA repository interfaces.
+2025-09-13 21:24:34:319 [restartedMain]  INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 21:24:34:347 [restartedMain]  INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-13 21:24:34:354 [restartedMain]  INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 21:24:34:356 [restartedMain]  INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-09-13 21:24:34:483 [restartedMain]  INFO o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 21:24:34:485 [restartedMain]  INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4040 ms
+2025-09-13 21:24:35:185 [restartedMain]  INFO o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-13 21:24:35:308 [restartedMain]  INFO org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-13 21:24:35:397 [restartedMain]  INFO o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-09-13 21:24:35:959 [restartedMain]  INFO o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 21:24:36:004 [restartedMain]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 21:24:36:534 [restartedMain]  INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@37d41ea2
+2025-09-13 21:24:36:538 [restartedMain]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 21:24:36:621 [restartedMain]  WARN org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 21:24:36:649 [restartedMain]  INFO o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-13 21:24:37:896 [restartedMain]  INFO o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-13 21:24:37:996 [restartedMain]  INFO o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 21:24:38:670 [restartedMain]  WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 21:24:38:764 [restartedMain]  INFO o.s.v.b.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-09-13 21:24:39:995 [restartedMain]  INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 21:24:40:007 [restartedMain]  INFO o.s.b.a.e.web.EndpointLinksResolver - Exposing 15 endpoints beneath base path '/actuator'
+2025-09-13 21:24:40:117 [restartedMain]  INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-13 21:24:40:144 [restartedMain]  INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-13 21:24:40:166 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - Started BitnbyteApplication in 11.026 seconds (process running for 12.04)
+2025-09-13 21:24:40:314 [restartedMain]  INFO c.b.bitnbyte.BitnbyteApplication - This is just test informations
+2025-09-13 21:24:56:721 [http-nio-8080-exec-1]  INFO o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 21:24:56:722 [http-nio-8080-exec-1]  INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 21:24:56:727 [http-nio-8080-exec-1]  INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-09-13 22:07:32:212 [SpringApplicationShutdownHook]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13 22:07:32:222 [tomcat-shutdown]  INFO o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-13 22:07:32:228 [SpringApplicationShutdownHook]  INFO o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 22:07:32:233 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-09-13 22:07:32:242 [SpringApplicationShutdownHook]  INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
